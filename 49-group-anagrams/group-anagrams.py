@@ -1,6 +1,6 @@
 class Solution:
     def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
-        groups = dict()
+        groups = {}
         for s in strs:
             key = tuple(sorted(s))
             if key in groups:
