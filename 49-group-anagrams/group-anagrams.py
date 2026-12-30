@@ -2,7 +2,7 @@ class Solution:
     def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
         groups = dict()
         for s in strs:
-            key = "".join(sorted(s))
+            key = tuple(sorted(s))
             if key in groups:
                 groups[key].append(s)
             else:
