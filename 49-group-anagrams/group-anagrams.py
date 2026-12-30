@@ -3,7 +3,8 @@ class Solution:
         groups = dict()
         for s in strs:
             key = "".join(sorted(s))
-            if key not in groups:
-                groups[key] = []
-            groups[key].append(s)
+            if key in groups:
+                groups[key].append(s)
+            else:
+                groups[key] = [s]
         return list(groups.values())
